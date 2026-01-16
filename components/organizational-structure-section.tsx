@@ -247,6 +247,11 @@ export function OrganizationalStructureSection() {
             />
           </div>
 
+          {/* Connector to CTO */}
+        <div className="flex flex-col items-center mb-6">
+          <div className="w-0.5 h-60 bg-gradient-to-b from-gray-300 to-red-500" />
+        </div>
+
           {/* Financial Officer - Mokhtar */}
           <div className="flex flex-col items-center">
             <div className="w-0.5 h-6 bg-gray-300" />
@@ -260,10 +265,7 @@ export function OrganizationalStructureSection() {
           </div>
         </div>
 
-        {/* Connector to CTO */}
-        <div className="flex flex-col items-center mb-6">
-          <div className="w-0.5 h-8 bg-gradient-to-b from-gray-300 to-red-500" />
-        </div>
+        
 
         {/* CTO Level */}
         <div className="flex justify-center mb-4">
@@ -274,9 +276,9 @@ export function OrganizationalStructureSection() {
           </div>
         </div>
         
-        <div className=" flex items-center justify-center gap-10 w-full ">
+        <div className=" flex items-center justify-start mr-38 gap-10 w-full ">
           <div className="flex flex-col items-center">
-            <div className="w-0.5 h-6 bg-gray-300" />
+            
             <ExecutiveCard
               name="Mohamed Wad Al-Nour"
               role="System Admin"
@@ -284,6 +286,10 @@ export function OrganizationalStructureSection() {
               bgColor="bg-gradient-to-br from-slate-600 to-gray-700"
               size="small"
             />
+          </div>
+
+          <div className="flex flex-col items-center mb-6">
+            <div className="w-30 h-0.5 bg-gradient-to-b from-gray-300 to-red-500" />
           </div>
 
           <div className="flex flex-col items-center ">

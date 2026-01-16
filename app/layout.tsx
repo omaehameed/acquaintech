@@ -18,19 +18,19 @@ export const metadata: Metadata = {
   title: "Acquaintech – اكـوينتك | نمكّن رحلتك الرقمية",
   description:
     "شركة عراقية رائدة في الحلول الرقمية والبرمجيات الذكية، متخصصة في تطوير حلول متكاملة من التصميم إلى الإطلاق",
-  generator: "v0.app",
+  generator: "omarhameed.dev",
   icons: {
     icon: [
       {
-        url: "/icon-light-32x32.png",
+        url: "/images/logo.png",
         media: "(prefers-color-scheme: light)",
       },
       {
-        url: "/icon-dark-32x32.png",
+        url: "/images/logo.png",
         media: "(prefers-color-scheme: dark)",
       },
       {
-        url: "/icon.svg",
+        url: "/images/logo.png",
         type: "image/svg+xml",
       },
     ],
@@ -52,3 +52,14 @@ export default function RootLayout({
     </html>
   )
 }
+
+
+/**
+ echo "# acquaintech" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/omaehameed/acquaintech.git
+git push -u origin main
+ */
